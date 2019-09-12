@@ -17,6 +17,6 @@ You can install it from http://www.oracle.com/technetwork/java/javase/downloads/
 
 ### Downloads
 
-* [`routes-3.7.1-bin.tar.gz`](https://raw.github.com/m-marini/routes/master/Routes/downloads/routes-3.7.1-bin.tar.gz)
-* [`routes-3.7.1-bin.zip`](https://raw.github.com/m-marini/routes/master/Routes/downloads/routes-3.7.1-bin.zip)
+* [`routes-3.7.1-bin.tar.gz`](https://raw.github.com/m-marini/routes/master/downloads/routes-3.7.1-bin.tar.gz)
+* [`routes-3.7.1-bin.zip`](https://raw.github.com/m-marini/routes/master/downloads/routes-3.7.1-bin.zip)
 
