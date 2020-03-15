@@ -1,6 +1,6 @@
 ### Install Routes application
 
-The latest available release is `routes-5.0.0`
+The latest available release is `routes-5.0.1`
 
 To install the application:
 
@@ -11,10 +11,12 @@ To install the application:
 
 **NOTES**
 
-To run the application you need the Java Runtime Environment 1.8 installed.
+To run the application you need the Java Runtime Environment 11 installed.
 
 ### Downloads
 
+* [`routes-5.0.1-bin.tar.gz`](https://github.com/m-marini/routes/raw/routes-5.0.1/downloads/routes-5.0.1-bin.tar.gz)
+* [`routes-5.0.1-bin.zip`](https://github.com/m-marini/routes/raw/routes-5.0.1/downloads/routes-5.0.1-bin.zip)
 * [`routes-5.0.0-bin.tar.gz`](https://github.com/m-marini/routes/raw/routes-5.0.0/downloads/routes-5.0.0-bin.tar.gz)
 * [`routes-5.0.0-bin.zip`](https://github.com/m-marini/routes/raw/routes-5.0.0/downloads/routes-5.0.0-bin.zip)
 * [`routes-4.2.0-bin.tar.gz`](https://github.com/m-marini/routes/raw/routes-4.2.0/downloads/routes-4.2.0-bin.tar.gz)
