@@ -15,6 +15,8 @@ To run the application you need the Java Runtime Environment 11 installed.
 
 ### Downloads
 
+* [`routes-4.3.2-bin.tar.gz`](https://github.com/m-marini/routes/releases/download/v4.3.2/routes-4.3.2-bin.zip)
+* [`routes-4.3.2-bin.zip`](https://github.com/m-marini/routes/releases/download/v4.3.2/routes-4.3.2-bin.zip)
 * [`routes-4.3.1-bin.tar.gz`](https://github.com/m-marini/routes/releases/download/v4.3.1/routes-4.3.1-bin.zip)
 * [`routes-4.3.1-bin.zip`](https://github.com/m-marini/routes/releases/download/v4.3.1/routes-4.3.1-bin.zip)
 * [`routes-4.3.0-bin.tar.gz`](https://github.com/m-marini/routes/releases/download/v4.3.0/routes-4.3.0-bin.zip)
