@@ -1,6 +1,6 @@
 ### Install Routes application
 
-The latest available release is `routes-4.3.8`
+The latest available release is `routes-4.3.9`
 
 To install the application:
 
