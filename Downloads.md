@@ -1,6 +1,6 @@
 ### Install Routes application
 
-The latest available release is `routes-4.3.12`
+The latest available release is `routes-4.3.14`
 
 To install the application:
 
@@ -15,11 +15,13 @@ To run the application you need the Java Runtime Environment 11 installed.
 
 ### Downloads
 
-* [`routes-4.3.13-bin.tar.gz`](https://github.com/m-marini/routes/releases/download/v4.3.13/routes-4.3.13-bin.zip)
-* [`routes-4.3.13-bin.zip`](https://github.com/m-marini/routes/releases/download/v4.3.13/routes-4.3.13-bin.zip)
+* [`routes-4.3.14-bin.tar.gz`](https://github.com/m-marini/routes/releases/download/v4.3.14/routes-4.3.14-bin.zip)
+* [`routes-4.3.14-bin.zip`](https://github.com/m-marini/routes/releases/download/v4.3.14/routes-4.3.14-bin.zip)
 
 ### Previous releases downloads
 
+* [`routes-4.3.13-bin.tar.gz`](https://github.com/m-marini/routes/releases/download/v4.3.13/routes-4.3.13-bin.zip)
+* [`routes-4.3.13-bin.zip`](https://github.com/m-marini/routes/releases/download/v4.3.13/routes-4.3.13-bin.zip)
 * [`routes-4.3.12-bin.tar.gz`](https://github.com/m-marini/routes/releases/download/v4.3.12/routes-4.3.12-bin.zip)
 * [`routes-4.3.12-bin.zip`](https://github.com/m-marini/routes/releases/download/v4.3.12/routes-4.3.12-bin.zip)
 * [`routes-4.3.11-bin.tar.gz`](https://github.com/m-marini/routes/releases/download/v4.3.11/routes-4.3.11-bin.zip)
